@@ -1,0 +1,10 @@
+{
+    "features": {
+        "EXT_SOURCE_2": 0.55,
+        "EXT_SOURCE_3": 0.42,
+        "AMT_CREDIT": 500000,
+        "AMT_INCOME_TOTAL": 150000,
+        "DAYS_BIRTH": -15000,
+        "DAYS_EMPLOYED": -3000
+    }
+}

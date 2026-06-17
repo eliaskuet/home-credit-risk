@@ -1,0 +1,9 @@
+https://www.kaggle.com/competitions/bosch-production-line-performance/overview
+
+https://www.kaggle.com/competitions/home-credit-default-risk
+
+https://www.kaggle.com/competitions/grupo-bimbo-inventory-demand
+
+https://www.kaggle.com/competitions/talkingdata-adtracking-fraud-detection
+
+https://www.kaggle.com/competitions/mercari-price-suggestion-challenge
